@@ -32,7 +32,7 @@ a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 /* 路線図: 地域のアイコンを並べた大きめのカード */
 .rosenzu{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:var(--shadow);color:inherit;text-decoration:none}
 .rosenzu:hover{border-color:var(--mute)}
-.rosenzu .icons{display:flex;gap:8px;margin-bottom:12px}
+.rosenzu .icons{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
 .rosenzu .icons img{width:44px;height:44px;border-radius:10px;box-shadow:0 0 0 1px var(--line)}
 .rosenzu b{display:block;font-size:20px;line-height:1.35}
 .rosenzu span{display:block;font-size:14px;color:var(--mute)}
@@ -51,9 +51,9 @@ footer a{color:var(--acc)}
 
 <h2 id="rz">路線図</h2>
 <a class="rosenzu" href="rosenzu/" aria-labelledby="rz rz-t">
-  <div class="icons" aria-hidden="true"><img src="rosenzu/icons/hokkaido.png" alt=""><img src="rosenzu/icons/shutoken.png" alt=""><img src="rosenzu/icons/tokyo.png" alt=""><img src="rosenzu/icons/hokuriku.png" alt=""><img src="rosenzu/icons/kyushu.png" alt=""></div>
+  <div class="icons" aria-hidden="true"><img src="rosenzu/icons/hokkaido.png" alt=""><img src="rosenzu/icons/kitatohoku.png" alt=""><img src="rosenzu/icons/minamitohoku.png" alt=""><img src="rosenzu/icons/shutoken.png" alt=""><img src="rosenzu/icons/tokyo.png" alt=""><img src="rosenzu/icons/hokuriku.png" alt=""><img src="rosenzu/icons/tokai.png" alt=""><img src="rosenzu/icons/kansai.png" alt=""><img src="rosenzu/icons/chugoku.png" alt=""><img src="rosenzu/icons/kyushu.png" alt=""></div>
   <b id="rz-t">地域別 鉄道路線図</b>
-  <span>北海道・首都圏・東京23区・北陸・九州。駅をタップすると、乗り入れ路線・隣の駅・名所がわかります。</span>
+  <span>北海道から九州まで10地域。駅をタップすると、乗り入れ路線・隣の駅・名所がわかります。</span>
   <em class="go">地域を選ぶ ›</em>
 </a>
 
